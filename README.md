@@ -1,7 +1,7 @@
 ﻿# Monterey – Persian Refined Edition
 
 <p align="center">
-  <img src="Screenshots/Main-Preview.png" alt="Monterey Preview" width="100%">
+  <img src="./Screenshots/Main-Preview" alt="Monterey Preview" width="100%">
 </p>
 
 
