@@ -1,8 +1,8 @@
 [Variables]
 ListName=Reminders
-Item1=3
-Item2=1
-Item3=2
+Item1=1
+Item2=2
+Item3=3
 Item4=4
 Item5=5
 Item6=
