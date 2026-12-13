@@ -1,5 +1,9 @@
 ﻿# Monterey – Persian Refined Edition
 
+ <p align="center">
+  <img src="./Screenshots/Main-Preview.PNG" alt="Monterey Preview" width="100%">
+</p>
+
 [🇮🇷 فارسی](README.fa.md) | [🇬🇧 English](README.md) | [🇷🇺 Русский](README.ru.md) | [🇺🇦 Українська](README.uk.md) | [🇩🇪 Deutsch](README.de.md)
 
 ## Willkommen!
