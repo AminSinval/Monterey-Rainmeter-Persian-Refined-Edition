@@ -31,7 +31,7 @@ This is an independent, unofficial modification of the original project.
 ## Get started
 
 1. Install [Rainmeter](https://www.rainmeter.net/) (version 4.5.28 or newer)
-2. Open the [latest release](https://github.com/YOUR_USERNAME/YOUR_REPO/releases/latest) and download `Monterey_Rainmeter__Persian_Refined_Edition__v1_0.rmskin`
+2. Open the [latest release](https://github.com/AminSinval/Monterey-Rainmeter-Persian-Refined-Edition/releases/tag/v1.0) and download `Monterey_Rainmeter__Persian_Refined_Edition__v1_0.rmskin`
 3. Double-click the downloaded file and press **Install**
 4. Right-click any widget → **Settings** → **Language** to change the language
 
@@ -62,6 +62,83 @@ We have 13 widgets available. The 9 originals are improved, and 4 new widgets ar
 |<img src="images/icons/UpcomingEvents.png" width="40" />|**Upcoming Events** 🆕|A countdown to your next event in days, hours, minutes and seconds. Set the target by Gregorian or Jalali date and time, with an alarm. Optional background image|
 |<img src="images/icons/QuickLauncher.png" width="40" />|**Quick Launcher** 🆕|Opens any app or website with a double click. The icon can be automatic, custom or none, and each launcher can have its own background. Add as many as you need|
 |<img src="images/icons/Chande.png" width="40" />|**Chande** 🆕|Live prices in Toman: US Dollar, Euro, British Pound, Indian Rupee, Ukrainian Hryvnia, Tether, 18K gold and Bahar Azadi coin. Choose what shows in each slot and whether the daily change is an amount or a percent. Double-click opens nerkhara.com|
+
+## What's new in this edition
+
+In this edition the original widgets have been redesigned and improved, and several new widgets have been added. Here is what changed in each part.
+
+### Updated widgets
+
+#### <img src="images/icons/Clock.png" width="28" align="absmiddle" /> Clock
+
+- Added a digital display mode next to the previous look, with a switch between the two.
+- In the Wide size you can choose the Jalali (Shamsi) or Gregorian calendar for the date.
+
+#### <img src="images/icons/Calendar.png" width="28" align="absmiddle" /> Calendar
+
+- Added Jalali (Shamsi) calendar support, with a switch between Jalali and Gregorian.
+- Improved the look and overall design of the widget.
+
+#### <img src="images/icons/Monitor.png" width="28" align="absmiddle" /> Monitor
+
+- Added GPU usage to the system monitoring information.
+
+#### <img src="images/icons/Notes.png" width="28" align="absmiddle" /> Notes
+
+- Added Jalali (Shamsi) calendar support, with a switch between Jalali and Gregorian.
+
+#### <img src="images/icons/Music.png" width="28" align="absmiddle" /> Music
+
+- Double-click the widget to open Spotify directly.
+- Visual changes, including replacing the Apple Music logo with Spotify and other graphic fixes.
+
+#### <img src="images/icons/Timer.png" width="28" align="absmiddle" /> Timer
+
+- Improved the look and design of the Wide size.
+
+### New widgets
+
+#### <img src="images/icons/SpeedTest.png" width="28" align="absmiddle" /> Speed Test
+
+- Shows your current internet speed. Note that the displayed values may not be completely accurate.
+- Double-click the widget to open [Speedtest.net](https://www.speedtest.net/).
+- The CMD button opens the Windows Command Prompt and pings `4.2.2.4`.
+- Switch the speed unit between megabits per second (Mbps) and megabytes per second (MB/s).
+
+#### <img src="images/icons/UpcomingEvents.png" width="28" align="absmiddle" /> Upcoming Events
+
+- Shows a countdown to the next event in days, hours, minutes and seconds.
+- Set the title, date and time of the event using the Jalali (Shamsi) or Gregorian calendar.
+- Set an alarm for events.
+- Choose your own background image (optional).
+
+#### <img src="images/icons/QuickLauncher.png" width="28" align="absmiddle" /> Quick Launcher
+
+- Add any app or website as a shortcut and open it with a double click.
+- Choose the icon in three ways: automatic, custom or no icon.
+- Set a separate background image for each shortcut.
+- Add as many shortcuts as you like.
+
+#### <img src="images/icons/Chande.png" width="28" align="absmiddle" /> Chande
+
+- Shows live prices in Toman for:
+    - US Dollar
+    - Euro
+    - British Pound
+    - Indian Rupee
+    - Ukrainian Hryvnia
+    - Tether (USDT)
+    - 18K gold
+    - Bahar Azadi coin
+- Choose the currency or asset for each display slot.
+- Shows the daily price change as an amount or a percent.
+- Double-click the widget to open [NerkhAra.com](https://nerkhara.com/).
+
+### ⚙️ Dashboard
+
+- Improved the look and overall design of the dashboard.
+- Redesigned the Appearance section, with a smarter and more harmonious color scheme selection.
+- Added Persian to the selectable languages.
 
 ## Sizes
 
