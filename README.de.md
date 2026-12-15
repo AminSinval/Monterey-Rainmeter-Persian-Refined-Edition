@@ -33,7 +33,7 @@ Dies ist eine unabhängige, inoffizielle Modifikation des Originalprojekts.
 1. Installiere [Rainmeter](https://www.rainmeter.net/) (Version 4.5.28 oder neuer)
 2. Öffne das [neueste Release](https://github.com/AminSinval/Monterey-Rainmeter-Persian-Refined-Edition/releases/tag/v1.0) und lade `Monterey_Rainmeter__Persian_Refined_Edition__v1_0.rmskin` herunter
 3. Doppelklicke auf die heruntergeladene Datei und klicke auf **Install**
-4. Zum Ändern der Sprache: Rechtsklick auf ein beliebiges Widget → **Settings** → **Language**
+4. Zum Ändern der Sprache öffne das Dashboard-Panel und wähle im Bereich **Language** deine Sprache
 
 > - Installiere nur über die `.rmskin`-Datei. Wenn der Skin-Ordner von Hand in `Skins` kopiert wird, können sich die Widgets fehlerhaft verhalten.
 > 
@@ -49,7 +49,7 @@ Es sind 13 Widgets verfügbar. Die 9 Originale wurden verbessert, die 4 neuen si
 
 |Symbol|Widget|Beschreibung|
 |-|-|-|
-|<img src="images/icons/Clock.png" width="40" />|**Clock**|Zeigt die aktuelle Uhrzeit jeder Zeitzone, mit oder ohne Sekunden. Das Datum kann gregorianisch oder dschalali (Schamsi) sein|
+|<img src="images/icons/Clock.png" width="40" />|**Clock**|Zeigt die aktuelle Uhrzeit jeder Zeitzone, mit oder ohne Sekunden. Das Datum kann gregorianisch oder dschalali (Schamsi) sein. Außerdem kannst du einen digitalen Anzeigemodus wählen|
 |<img src="images/icons/Calendar.png" width="40" />|**Calendar**|Zeigt den aktuellen Monat oder die aktuelle Woche, wahlweise mit Montag oder Sonntag als erstem Wochentag. Gregorianischer oder dschalali (Schamsi) Kalender|
 |<img src="images/icons/Music.png" width="40" />|**Music**|Steuert deinen Musikplayer. Zeigt während der Wiedergabe ein unscharfes Albumcover als Hintergrund<br/>Unterstützte Player: WMP, AIMP, CAD, iTunes, Spotify, YouTube, Winamp|
 |<img src="images/icons/Weather.png" width="40" />|**Weather**|Zeigt die stündliche und tägliche Vorhersage.<br/>Die Vorhersage lässt sich durch Eingabe deines Ortes ändern|
@@ -58,7 +58,7 @@ Es sind 13 Widgets verfügbar. Die 9 Originale wurden verbessert, die 4 neuen si
 |<img src="images/icons/Notes.png" width="40" />|**Notes**|Schneller Zugriff auf deine wichtigsten Textinformationen|
 |<img src="images/icons/Reminders.png" width="40" />|**Reminders**|Eine einfache To-do-Liste mit Zähler|
 |<img src="images/icons/Timer.png" width="40" />|**Timer**|Ein einfacher Countdown mit Alarmton|
-|<img src="images/icons/SpeedTest.png" width="40" />|**Speed Test** 🆕|Zeigt deine aktuelle Download- und Upload-Geschwindigkeit live an. In den Einstellungen wählst du MB/s oder Mb/s. Die Größe Wide ergänzt eine bewegte Grafik|
+|<img src="images/icons/SpeedTest.png" width="40" />|**Speed Test** 🆕|Zeigt deine aktuelle Download- und Upload-Geschwindigkeit live an. In den Einstellungen wählst du MB/s oder Mb/s. Die Größen Medium, Wide und Large zeigen zusätzlich eine bewegte Grafik|
 |<img src="images/icons/UpcomingEvents.png" width="40" />|**Upcoming Events** 🆕|Ein Countdown bis zu deinem nächsten Termin in Tagen, Stunden, Minuten und Sekunden. Das Ziel legst du per gregorianischem oder dschalali Datum und Uhrzeit fest, mit Alarm. Optionales Hintergrundbild|
 |<img src="images/icons/QuickLauncher.png" width="40" />|**Quick Launcher** 🆕|Öffnet jede App oder Website per Doppelklick. Das Symbol kann automatisch, eigenes oder keines sein, und jeder Starter kann einen eigenen Hintergrund haben. Füge so viele hinzu, wie du brauchst|
 |<img src="images/icons/Chande.png" width="40" />|**Chande** 🆕|Aktuelle Preise in Toman: US-Dollar, Euro, Britisches Pfund, Indische Rupie, Ukrainische Hrywnja, Tether, 18-Karat-Gold und Bahar-Azadi-Münze. Wähle, was in jedem Platz angezeigt wird und ob die Tagesänderung als Betrag oder Prozent erscheint. Doppelklick öffnet nerkhara.com|
@@ -78,6 +78,7 @@ In dieser Edition wurden die bisherigen Widgets neu gestaltet und verbessert, un
 
 - Unterstützung für den Dschalali-Kalender (Schamsi) hinzugefügt, mit Umschaltung zwischen Dschalali und gregorianisch.
 - Aussehen und Gesamtdesign des Widgets wurden verbessert.
+- Ein Doppelklick auf das Widget öffnet eine Kalender-Website mit dem Dschalali-Kalender (Schamsi). Auf der Website selbst kannst du die Sprache auf Englisch umstellen, damit der gregorianische Kalender angezeigt wird.
 
 #### <img src="images/icons/Monitor.png" width="28" align="absmiddle" /> Monitor
 

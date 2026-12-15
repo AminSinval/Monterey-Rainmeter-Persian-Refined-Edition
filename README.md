@@ -33,7 +33,7 @@ This is an independent, unofficial modification of the original project.
 1. Install [Rainmeter](https://www.rainmeter.net/) (version 4.5.28 or newer)
 2. Open the [latest release](https://github.com/AminSinval/Monterey-Rainmeter-Persian-Refined-Edition/releases/tag/v1.0) and download `Monterey_Rainmeter__Persian_Refined_Edition__v1_0.rmskin`
 3. Double-click the downloaded file and press **Install**
-4. Right-click any widget → **Settings** → **Language** to change the language
+4. To change the language, open the Dashboard panel and choose your language in the **Language** section
 
 > - Install with the `.rmskin` file only. Copying the skin folder into `Skins` by hand can make the widgets behave badly.
 > 
@@ -49,7 +49,7 @@ We have 13 widgets available. The 9 originals are improved, and 4 new widgets ar
 
 |Icon|Widget|Description|
 |-|-|-|
-|<img src="images/icons/Clock.png" width="40" />|**Clock**|Shows current time of any timezone, with or without seconds. The date can be Gregorian or Jalali (Shamsi)|
+|<img src="images/icons/Clock.png" width="40" />|**Clock**|Shows current time of any timezone, with or without seconds. The date can be Gregorian or Jalali (Shamsi). You can also choose a digital display mode|
 |<img src="images/icons/Calendar.png" width="40" />|**Calendar**|Shows the current month or week, with Monday or Sunday as first day of week. Gregorian or Jalali (Shamsi) calendar|
 |<img src="images/icons/Music.png" width="40" />|**Music**|Allows you to control music player. Shows a blurred album cover as the background while a track plays<br/>Supported players: WMP, AIMP, CAD, iTunes, Spotify, YouTube, Winamp|
 |<img src="images/icons/Weather.png" width="40" />|**Weather**|Shows hourly and daily forecast.<br/>You can change the forecast by entering your city name|
@@ -58,7 +58,7 @@ We have 13 widgets available. The 9 originals are improved, and 4 new widgets ar
 |<img src="images/icons/Notes.png" width="40" />|**Notes**|Gives you a quick access to your most important text information|
 |<img src="images/icons/Reminders.png" width="40" />|**Reminders**|A basic to-do list with counter|
 |<img src="images/icons/Timer.png" width="40" />|**Timer**|A basic countdown with an alarm sound|
-|<img src="images/icons/SpeedTest.png" width="40" />|**Speed Test** 🆕|Shows your current download and upload speed live. Choose MB/s or Mb/s in Settings. The Wide size adds a moving graph|
+|<img src="images/icons/SpeedTest.png" width="40" />|**Speed Test** 🆕|Shows your current download and upload speed live. Choose MB/s or Mb/s in Settings. The Medium, Wide and Large sizes also have a moving graph|
 |<img src="images/icons/UpcomingEvents.png" width="40" />|**Upcoming Events** 🆕|A countdown to your next event in days, hours, minutes and seconds. Set the target by Gregorian or Jalali date and time, with an alarm. Optional background image|
 |<img src="images/icons/QuickLauncher.png" width="40" />|**Quick Launcher** 🆕|Opens any app or website with a double click. The icon can be automatic, custom or none, and each launcher can have its own background. Add as many as you need|
 |<img src="images/icons/Chande.png" width="40" />|**Chande** 🆕|Live prices in Toman: US Dollar, Euro, British Pound, Indian Rupee, Ukrainian Hryvnia, Tether, 18K gold and Bahar Azadi coin. Choose what shows in each slot and whether the daily change is an amount or a percent. Double-click opens nerkhara.com|
@@ -78,6 +78,7 @@ In this edition the original widgets have been redesigned and improved, and seve
 
 - Added Jalali (Shamsi) calendar support, with a switch between Jalali and Gregorian.
 - Improved the look and overall design of the widget.
+- Double-click the widget to open a calendar website that shows the Jalali (Shamsi) calendar. On the site itself you can switch the language to English to show the Gregorian calendar.
 
 #### <img src="images/icons/Monitor.png" width="28" align="absmiddle" /> Monitor
 
